@@ -1,79 +1,61 @@
-<!D**TYPE**tml>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<met**charset="utf-8">
-<meta name="view**rt**content="width=device-width, init**l-scale=1">
-<title>Dealer Noticeb**rd</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dealer Noticeboard</title>
 
 <style>
-body{
-   **argin:0;
-    background**f6f5f1;
-    font**amily:system-ui,Segoe**I,Arial,sans-serif;
-**  color:#1f1f1c;
-**
-main{
-    max-width:720px;
-**  margin:0 auto;
-    padding**4px 16px;
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f5f1;
+    margin: 0;
+    padding: 20px;
 }
 
-.note**    background:#fff;
-    border:1** solid #e2e0d8;
-**  border-radius:10px;
-    padding***px 16px;
-    margin-bottom:**px;
+.container {
+    max-width: 900px;
+    margin: auto;
 }
 
-.tag{
-    display:inline-b**ck**    padding:4px 10**;
-    border-radius:99px;
-   **ont-size:12px;
-    font-weight:**0;
-    margin-bottom:8**;
+h1 {
+    color: #003366;
 }
 
-.low{
-    background:#fef3c7**   **olor:#b**309;
+.notice {
+    background: white;
+    border-left: 5px solid #003366;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
 }
 
-.out{
-    background:#fee**2;
-    color:#b91c**;
+.low-stock {
+    border-left-color: orange;
 }
 
-.back{
-    background:#dc**e7;
-    color:#15803d**}
-
-.info{
-    background:#dbeafe**    color:#1d4ed8;
-**
-.meta{
-    color:#666**    font-size:12**;
-    margin-top:8px;
+.urgent {
+    border-left-color: red;
 }
-**style>
+</style>
 </head>
-
 <body>
 
-<main**
-<h1>Dealer Noticeboard</h1**
-<div class="note">
-<span**lass="tag info">Info</span>
-<div**im is a sexy beast**div>
-<div class="meta">1**ec 2026</div>
+<div class="container">
+
+<h1>Bruntons Dealer Noticeboard</h1>
+
+<div class="notice low-stock">
+    <h2>160 Pivot Pins</h2>
+    <p>4 in stock - on order, due Feb 27</p>
 </div>
 
-**iv class="note">
-<span class="tag**ow**Low Stock</span>
-<div>160 Pivot**ins (we can take a few from servi** kits**n emergency)</div>
-<div class="me**">1 Dec 2026**div>
+<div class="notice">
+    <h2>General Update</h2>
+    <p>Dealer board now online.</p>
 </div>
 
-</main>
+</div>
 
 </body>
-</h**l>
-``**
+</html>
